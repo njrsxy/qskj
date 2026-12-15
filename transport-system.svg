@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#52616a"/><stop offset=".48" stop-color="#273742"/><stop offset="1" stop-color="#14212a"/></linearGradient><linearGradient id="light" x2="0" y2="1"><stop stop-color="#e4c87f" stop-opacity=".55"/><stop offset="1" stop-color="#e4c87f" stop-opacity="0"/></linearGradient></defs>
+  <rect width="900" height="600" fill="url(#bg)"/>
+  <path d="M0 125 205 190v410H0Zm900 0-205 65v410h205Z" fill="#192630"/>
+  <path d="M0 125 205 190m490 0 205-65M0 600l205-150m490 0L900 600" fill="none" stroke="#89959a" stroke-opacity=".24" stroke-width="6"/>
+  <path d="M120 210h660" stroke="#b9c3c0" stroke-width="11"/><path d="M120 221h660" stroke="#596c75" stroke-width="4"/>
+  <path d="M292 221v86m295-86v86" stroke="#9ba7a5" stroke-width="7"/>
+  <path d="M260 300h361l47 30-22 75H244l-26-49Z" fill="#b28b49" stroke="#dec484" stroke-width="4"/>
+  <path d="m220 354 25-54h50l-15 105h-30Zm448-54h-50l17 105h28l22-75Z" fill="#665638"/>
+  <rect x="285" y="317" width="75" height="42" rx="3" fill="#53646b"/><rect x="381" y="317" width="75" height="42" rx="3" fill="#53646b"/><rect x="477" y="317" width="75" height="42" rx="3" fill="#53646b"/>
+  <path d="M0 475h900v125H0Z" fill="#101a22"/><path d="m0 493 205-79h490l205 79" fill="none" stroke="#d2b66f" stroke-opacity=".35" stroke-width="3"/>
+  <path d="M445 0v210" stroke="url(#light)" stroke-width="180"/><text x="55" y="548" fill="#c6d0d3" font-family="Arial,sans-serif" font-size="16" letter-spacing="4">TRANSPORT / ILLUSTRATION</text>
+</svg>
